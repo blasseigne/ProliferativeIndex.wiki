@@ -1,6 +1,6 @@
 Welcome to the ProliferativeIndex wiki!  Please note this is the 'minimum viable product'.  Additional functionality will be added soon. 
 
-The ProliferativeIndex R package^[Ramaker and Lasseigne, et al. biorxiv citation] provides users with R functions for calculating and analyzing the proliferative index (PI) from an RNA-seq dataset.  
+The ProliferativeIndex R package^[Ramaker and Lasseigne, et al. bioRxiv https://doi.org/10.1101/063057] provides users with R functions for calculating and analyzing the proliferative index (PI) from an RNA-seq dataset.  
 
 The PI was adapted from Venet, et al.^[Venet, et al. PLoS Computational Biology, 2011 and Ge, et al. Genomics, 2005.]:
 
