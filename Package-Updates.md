@@ -3,6 +3,7 @@
 -added a 'cran-comments.Rmd' file to record interactions during CRAN submission
 
 -Package now available on CRAN
+
 <br>
 
 **15 Feb 2017:** v 1.0.0
